@@ -122,4 +122,4 @@ The [documentation index](Docs-index) lists every page. The pages most people wa
 | **Game title** | Thomas's Bridge |
 | **ROM** | `thomas_bridge.gba` (header `THOMASBRIDGE` / `THOM01`), about 420 KB, committed for clone-and-play |
 | **Repo name** | `morris-bridge-gba` is the working codename and stayed |
-| **Engine licence** | Butano is zlib-licensed |
+| **Licence** | [MIT](https://github.com/hackmods/morris-bridge-gba/blob/main/LICENSE) for this project's code, art and music. The characters are not ours to license — see [NOTICE](https://github.com/hackmods/morris-bridge-gba/blob/main/NOTICE). Butano, the engine, is zlib-licensed |
